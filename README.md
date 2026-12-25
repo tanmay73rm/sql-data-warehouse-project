@@ -39,4 +39,4 @@ This project is licensed under the [MIT License](LICENSE). You are free to use, 
 
 ## 🌟 About Me
 
-Hi there! I'm Tanmay Mahajan, a Data Analyst and Python Automation Engineer with 2+ years of professional experience. I'm passionate about Data Engineering, Data Analytics, ETL Pipelines, and building automated, data-driven solutions. I enjoy learning new technologies and transforming complex data into meaningful insights.
+Hi there! I'm **Tanmay Mahajan**, a Data Analyst and Python Automation Engineer with 2+ years of professional experience. I'm passionate about Data Engineering, Data Analytics, ETL Pipelines, and building automated, data-driven solutions. I enjoy learning new technologies and transforming complex data into meaningful insights.
